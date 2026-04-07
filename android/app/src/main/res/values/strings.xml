@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Tsunode</string>
+    <string name="title_activity_main">Tsunode</string>
+    <string name="package_name">com.tsunode.app</string>
+    <string name="custom_url_scheme">com.tsunode.app</string>
+</resources>
